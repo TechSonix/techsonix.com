@@ -8,6 +8,7 @@ export default function PolicyLayout({
   backHref = "/about/",
   backLabel = "TechSonix",
   supportHref = "/support/",
+  updated = site.updated,
 }: {
   title: string;
   intro: string;
@@ -15,6 +16,7 @@ export default function PolicyLayout({
   backHref?: string;
   backLabel?: string;
   supportHref?: string;
+  updated?: string;
 }) {
   return (
     <>
@@ -25,7 +27,7 @@ export default function PolicyLayout({
         <p className="eyebrow">TechSonix, Inc. / Legal & support</p>
         <h1>{title}</h1>
         <p className="lede">{intro}</p>
-        <p className="meta">Last updated {site.updated}</p>
+        <p className="meta">Last updated {updated}</p>
       </section>
       <div className="wrap policy-grid">
         <aside className="policy-nav">
