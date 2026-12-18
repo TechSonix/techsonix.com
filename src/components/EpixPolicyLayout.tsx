@@ -4,6 +4,7 @@ export default function EpixPolicyLayout(props: {
   title: string;
   intro: string;
   sections: PolicySection[];
+  updated?: string;
 }) {
   return (
     <PolicyLayout

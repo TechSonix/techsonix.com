@@ -117,6 +117,16 @@ const sections: PolicySection[] = [
           advice.
         </p>
         <p>
+          The wallet can swap assets on the Osmosis network and bridge EPIX
+          between networks. Swaps and bridges are run by independent protocols,
+          liquidity pools, and relayers, not by TechSonix. TechSonix is not an
+          exchange or a party to your swap. A swap can take several steps across
+          networks. Prices can move before it completes, pools can charge their
+          own fees, and a step can fail and leave assets on another network
+          until you complete or recover the transfer. Use swaps only where they
+          are lawful for you.
+        </p>
+        <p>
           Independent services may impose their own fees and terms. A software
           connection does not mean TechSonix is a party to your transaction. You
           are responsible for the network and third-party fees associated with
@@ -160,7 +170,8 @@ const sections: PolicySection[] = [
           <li>
             Failures, vulnerabilities, outages, or misconduct of independent
             blockchains, smart contracts, validators, RPC providers, bridges,
-            exchanges, hardware wallets, or other third-party services.
+            relayers, liquidity pools, exchanges, hardware wallets, or other
+            third-party services.
           </li>
           <li>
             Asset-price changes, loss of liquidity, network fees, transaction
@@ -215,6 +226,36 @@ const sections: PolicySection[] = [
           TechSonix is not responsible for a third party’s conduct merely
           because its service can be reached through EpixNet, except to the
           extent applicable law provides otherwise.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: "programs",
+    title: "Xite programs, extensions, and nearby connections",
+    content: (
+      <>
+        <p>
+          A xite can include programs that run on your device (EVX) and, on
+          Android, browser extensions. These are provided by the xite’s
+          publisher, not TechSonix. TechSonix does not review every program or
+          extension. A signature identifies the publisher; it does not show that
+          a program is safe. Allow programs and install extensions only from
+          publishers you trust.
+        </p>
+        <p>
+          Programs run inside the EpixNet app within the permissions and limits
+          you approve. A flaw in a program or in the software that runs it could
+          affect the app or data stored in it. Programs you allow on a schedule
+          can run in the background and use battery, storage, and data. Content
+          a program publishes with your approval is content you publish, and the
+          responsibilities in these terms apply to it. You can turn off a xite’s
+          programs or remove an extension at any time.
+        </p>
+        <p>
+          Nearby features connect your device directly to other devices near
+          you. Content and messages you share that way are subject to the same
+          rules as other content you share.
         </p>
       </>
     ),
@@ -353,6 +394,7 @@ export default function Terms() {
       title="Terms of use."
       intro="The scope of TechSonix’s services, your responsibilities, and important limits when using EpixNet."
       sections={sections}
+      updated="December 17, 2026"
     />
   );
 }

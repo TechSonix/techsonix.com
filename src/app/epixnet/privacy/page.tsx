@@ -92,9 +92,12 @@ const sections: PolicySection[] = [
         <p>
           EpixNet stores application settings, downloaded xite data, network
           state, browser data, identity material, and wallet preferences on your
-          device as needed for the features you use. Local diagnostic logs may
-          contain network or error details. If you choose to share a log excerpt
-          for support, that excerpt becomes part of your support request.
+          device as needed for the features you use. It also stores the
+          permissions you give xites, such as program and alert approvals, along
+          with program run history, program workspaces, and background sync
+          progress. Local diagnostic logs may contain network or error details.
+          If you choose to share a log excerpt for support, that excerpt becomes
+          part of your support request.
         </p>
         <p>
           The integrated wallet is non-custodial and stores an encrypted
@@ -177,6 +180,14 @@ const sections: PolicySection[] = [
           signed transaction, and connection metadata.
         </p>
         <p>
+          The wallet can swap assets on the Osmosis network and move EPIX
+          between networks over IBC bridges. A swap or bridge transfer you
+          approve sends your public addresses, the assets and amounts, and the
+          signed transactions to the blockchain networks and RPC services
+          involved. These transactions are public and permanent on those
+          networks. TechSonix does not operate those networks or exchanges.
+        </p>
+        <p>
           Price and security features may use providers such as CoinGecko and
           phishing-list services. The endpoints depend on the network, release,
           and enabled feature. Connected applications receive information
@@ -194,21 +205,103 @@ const sections: PolicySection[] = [
     ),
   },
   {
+    id: "programs",
+    title: "Xite programs and extensions",
+    content: (
+      <>
+        <p>
+          A xite can include programs that run on your device, a feature called
+          EVX. A program runs only after you review its publisher, permissions,
+          and limits and allow it, either once or for that xite. On iOS and
+          Android, programs cannot make network requests themselves. A program
+          you allow may ask EpixNet to publish a signed contribution, such as a
+          tracker list, using the signing identity and feed sources you
+          approved. That contribution becomes public content. You can turn off a
+          xite’s programs at any time.
+        </p>
+        <p>
+          On Android, a xite can offer a browser extension. EpixNet installs it
+          only after you approve it. An extension can read and change the pages
+          it is allowed to access, under its publisher’s practices. You can
+          remove it at any time.
+        </p>
+        <p>
+          Programs and extensions are provided by xite publishers, not
+          TechSonix. TechSonix does not receive the data they handle on your
+          device.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: "background",
+    title: "Background sync and alerts",
+    content: (
+      <>
+        <p>
+          You can let EpixNet check xites for updates in the background. This is
+          off by default. Programs you allow on a schedule also run in the
+          background. In both cases your device’s operating system decides when
+          EpixNet may run. These checks connect to peers the same way as when
+          the app is open.
+        </p>
+        <p>
+          A xite can ask to alert you about new activity, such as new mail. If
+          you approve it and allow notifications, EpixNet creates a local
+          notification on your device with general text that does not include
+          message contents, names, or identities. Alerts do not use a push
+          service, and TechSonix does not receive them.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: "nearby",
+    title: "Nearby connections",
+    content: (
+      <>
+        <p>
+          When you turn on nearby mesh or local discovery, EpixNet can find and
+          connect to nearby devices over Bluetooth, the local network, and
+          direct Wi-Fi links (Wi-Fi Aware), and on some Android devices it can
+          host a temporary local Wi-Fi hotspot. These features are off until you
+          turn them on. They work without internet access.
+        </p>
+        <p>
+          Nearby devices receive the information needed to connect, such as
+          Bluetooth and Wi-Fi connection details, and the xite data and messages
+          you sync or send through them. Anyone nearby running compatible
+          software may be able to detect your device while these features are
+          on.
+        </p>
+      </>
+    ),
+  },
+  {
     id: "permissions",
     title: "Device permissions",
     content: (
       <>
         <p>
           Supported wallet flows may request camera access to scan QR codes,
-          including hardware-wallet interactions. Enabled nearby-network or mesh
-          features may require local-network or Bluetooth permissions, depending
-          on the platform.
+          including hardware-wallet interactions. Nearby features may request
+          Bluetooth, local-network, nearby Wi-Fi device, or Wi-Fi Aware
+          permissions, depending on the platform. Alerts request notification
+          permission.
+        </p>
+        <p>
+          On Android 12L and older, the operating system requires location
+          permission for Bluetooth and Wi-Fi discovery and for hosting a local
+          hotspot. EpixNet requests it only for those nearby features. It does
+          not use the permission to determine or record your location, and it
+          does not send location to TechSonix.
         </p>
         <p>
           You can deny or revoke permissions in your device settings. The
-          associated feature may then be unavailable. Granting a camera or
-          nearby-network permission is not permission to share wallet recovery
-          information.
+          associated feature may then be unavailable. Background sync and
+          program scheduling keep working if you decline notifications. Granting
+          a camera or nearby-network permission is not permission to share
+          wallet recovery information.
         </p>
       </>
     ),
@@ -294,6 +387,7 @@ export default function Privacy() {
       title="Privacy policy."
       intro="How information is handled by TechSonix, the EpixNet application, and the services you connect to."
       sections={sections}
+      updated="December 17, 2026"
     />
   );
 }
