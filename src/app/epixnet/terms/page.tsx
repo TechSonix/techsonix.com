@@ -120,11 +120,12 @@ const sections: PolicySection[] = [
           The wallet can swap assets on the Osmosis network and bridge EPIX
           between networks. Swaps and bridges are run by independent protocols,
           liquidity pools, and relayers, not by TechSonix. TechSonix is not an
-          exchange or a party to your swap. A swap can take several steps across
-          networks. Prices can move before it completes, pools can charge their
-          own fees, and a step can fail and leave assets on another network
-          until you complete or recover the transfer. Use swaps only where they
-          are lawful for you.
+          exchange or a party to your swap and charges no fee on swaps or bridge
+          transfers. You pay network fees and the fees set by the pools you
+          trade through. A swap can take several steps across networks. Prices
+          can move before it completes, pools can charge their own fees, and a
+          step can fail and leave assets on another network until you complete
+          or recover the transfer. Use swaps only where they are lawful for you.
         </p>
         <p>
           Independent services may impose their own fees and terms. A software

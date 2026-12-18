@@ -185,7 +185,8 @@ const sections: PolicySection[] = [
           approve sends your public addresses, the assets and amounts, and the
           signed transactions to the blockchain networks and RPC services
           involved. These transactions are public and permanent on those
-          networks. TechSonix does not operate those networks or exchanges.
+          networks. TechSonix does not operate those networks or exchanges and
+          does not receive these transactions.
         </p>
         <p>
           Price and security features may use providers such as CoinGecko and
