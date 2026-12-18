@@ -28,13 +28,11 @@ export default function Support() {
             No account, wallet connection, xID, or payment is needed to contact
             us.
           </p>
-          {site.contactEmail && (
-            <p>
-              <a className="text-link" href={`mailto:${site.contactEmail}`}>
-                {site.contactEmail}
-              </a>
-            </p>
-          )}
+          <p>
+            <a className="text-link" href={`mailto:${site.epixnetSupportEmail}`}>
+              {site.epixnetSupportEmail}
+            </a>
+          </p>
           <div className="link-list">
             <a href="/epixnet/community/#report">
               Report content or copyright concerns ↗

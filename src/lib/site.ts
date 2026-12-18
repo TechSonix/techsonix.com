@@ -9,6 +9,8 @@ export const site = {
     process.env.NEXT_PUBLIC_WEB3FORMS_KEY ||
     "816116b1-66d1-4b5b-a1b2-8a1954e5790c",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
+  // App support for EpixNet, listed in the app stores.
+  epixnetSupportEmail: "support@epix.zone",
 };
 export const services = [
   {
