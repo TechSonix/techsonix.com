@@ -54,6 +54,13 @@ const sections: PolicySection[] = [
           legally required.
         </p>
         <p>
+          Do not use EpixNet if you are located in, or ordinarily resident in, a
+          country or region subject to comprehensive sanctions, including Cuba,
+          Iran, North Korea, Syria and the Crimea, Donetsk and Luhansk regions
+          of Ukraine, or if you are on a sanctions list. Do not use a VPN or
+          other tool to get around this.
+        </p>
+        <p>
           You choose the destinations you visit, the people and services you
           transact with, and the content you access or share. You are
           responsible for your own decisions and for actions you authorize
@@ -395,7 +402,7 @@ export default function Terms() {
       title="Terms of use."
       intro="The scope of TechSonix’s services, your responsibilities, and important limits when using EpixNet."
       sections={sections}
-      updated="December 17, 2026"
+      updated="December 18, 2026"
     />
   );
 }
